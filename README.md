@@ -8,7 +8,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=800&color=4A9CFF&center=true&vCenter=true&width=720&lines=Python+%2B+TypeScript+Engineer;APIs%2C+SaaS%2C+and+practical+AI+integrations;Nigeria-based+%E2%80%A2+Available+for+remote+work" alt="Backend-first full-stack engineer based in Nigeria" />
 
 <p>
-  <a href="https://najibaio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://najiboladosu.com/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/najibaio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/najibaioladosu"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:najibaioladosu@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
